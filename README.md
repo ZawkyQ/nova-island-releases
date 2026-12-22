@@ -75,7 +75,7 @@ Opened the `.msix` directly and the **Install** button is grey? Windows does not
 |---|---|---|---|
 | Artist, title, album and length of the track (or the words you type in the manual search), to find lyrics | lrclib.net | A track without a local `.lrc` or saved lyrics starts, or you search by hand | Settings → Lyrics |
 | The voice model, once (~57 MB; ~31 MB if you pick Tiny) | huggingface.co and its file servers | While voice is on and the model is not on your PC yet (normally right after the first start) | Settings → Voice |
-| Update check (and the download count shown in About) | api.github.com, this repository | About a minute after start if "Check at start" is on (it is by default), and when you click "Check now" | Settings → About → Updates |
+| Update check (and the download count shown in About) | api.github.com, this repository | About a minute after start and then every 6 hours if the automatic check is on (it is by default), and when you click "Check now" | Settings → About → Updates |
 | The new version | github.com and its download servers, this repository | Only when you click "Download and install" | — |
 | Track, artist, album, player, progress, cover and buttons, shown in your Discord status to your friends and members of your servers | Discord, through the Discord app on your PC | While Discord is running | Settings → Discord |
 | Artist and title, to find a cover for the Discord status | itunes.apple.com, api.deezer.com | Only while connected to Discord | Settings → Discord |
